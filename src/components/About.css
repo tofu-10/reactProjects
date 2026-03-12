@@ -1,0 +1,14 @@
+/* ===================== ABOUT ===================== */
+.about h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 4rem;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+}
+
+.about p {
+  color: #aaa;
+  line-height: 1.8;
+  font-size: 1rem;
+  max-width: 600px;
+}

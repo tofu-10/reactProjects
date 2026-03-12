@@ -1,0 +1,54 @@
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-left: 4px solid #e62429;
+  padding-left: 32px;
+  margin-bottom: 64px;
+}
+
+.home-hero h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 1;
+  letter-spacing: 4px;
+}
+
+.home-hero p {
+  font-size: 1.1rem;
+  color: #aaa;
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 14px 36px;
+  background: #e62429;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  border: none;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.2s;
+}
+
+.hero-btn:hover { background: #ff3b41; }
+
+.stats { display: flex; gap: 48px; }
+
+.stat-number {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3rem;
+  color: #e62429;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666;
+}
